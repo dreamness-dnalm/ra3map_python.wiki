@@ -12,3 +12,8 @@ English | [中文文档](https://www.yuque.com/muzeqaq/ra3mapwiki/as3u8wg2spzdyp
 * get players
 * fetc/add/remove scripts (IN PROGRESS)
 * OTHERS
+
+# install or upgrade
+```
+pip install --upgrade ra3map
+```
