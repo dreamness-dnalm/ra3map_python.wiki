@@ -1,7 +1,8 @@
 ```python
 from ra3map import Ra3Map
 
-# Create a new map named 'm_1', whose playable area is 300x350, border width is 10, and generate 3 player start waypoints at random position.
+# Create a new map named 'm_1', whose playable area is 300x350, border width is 10, 
+# and generate 3 player start waypoints at random position.
 m_1 = Ra3Map.new_map(300, 350, 10, 'm_1', 3)
 
 # read a map named 'm_2'
